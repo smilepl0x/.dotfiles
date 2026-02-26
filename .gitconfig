@@ -1,0 +1,10 @@
+[init]
+	defaultBranch = master
+
+[alias]
+	co = checkout
+	ci = commit
+	br = branch
+	st = branch
+	a = add . 
+
