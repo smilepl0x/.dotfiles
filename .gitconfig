@@ -8,3 +8,10 @@
 	st = branch
 	a = add . 
 
+# Identity is deliberately NOT tracked here (public repository). It lives in
+# ~/.gitconfig.local, included below. On a new machine, create that file:
+#   [user]
+#   	email = you@example.com
+#   	name   = Your Name
+[include]
+	path = ~/.gitconfig.local
